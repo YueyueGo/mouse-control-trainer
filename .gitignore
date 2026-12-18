@@ -1,0 +1,4 @@
+.workbuddy/
+*.png
+_thumbs/
+node_modules/
